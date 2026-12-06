@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><title>MyLky Way</title><main>항해 리포트를 열고 있어요.</main>
+<script>
+const match = location.pathname.match(/^(.*\/)report\/([0-9a-f-]{36})\/?$/i);
+if (match) location.replace(match[1] + '?report=' + encodeURIComponent(match[2]));
+</script>
+</html>
